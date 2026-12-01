@@ -1,0 +1,65 @@
+:root {
+  color: #10253f;
+  background: #dcecf5;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 280px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background: #dcecf5;
+}
+
+.game-shell {
+  width: min(480px, calc(100vw - 24px));
+}
+
+.game-header {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0;
+}
+
+.score {
+  min-width: 92px;
+  text-align: right;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 112px);
+  aspect-ratio: 3 / 4;
+  background: #a9d8ed;
+  border: 2px solid #10253f;
+}
+
+.instructions {
+  min-height: 40px;
+  margin: 8px 0 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@media (max-width: 420px) {
+  .game-header { height: 42px; }
+  h1 { font-size: 18px; }
+  .instructions { min-height: 36px; }
+}
